@@ -109,7 +109,6 @@ export const WORK_CARDS = [
     liveUrl: "https://spark-movies-ten.vercel.app",
     repoUrl: "https://github.com/VinceBunsay-dev/Spark-Movies",
   },
-<<<<<<< HEAD
   {
     id: "chat-to-order",
     index: "05",
@@ -128,6 +127,4 @@ export const WORK_CARDS = [
     liveUrl: "https://chat-to-order.vercel.app",
     repoUrl: "https://github.com/VinceBunsay-dev/Chat-to-Order",
   },
-=======
->>>>>>> fb58229d7a3c323cba7bee8711c9ab54d096e6e3
 ];
