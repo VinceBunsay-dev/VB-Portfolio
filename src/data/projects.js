@@ -18,7 +18,7 @@ export const DEVELOPER_PROFILE = {
   email: "bunsaykarlskie@gmail.com",
   stats: [
     { target: 4, plus: "+", label: "Years CSR & Remote Ops" },
-    { target: 6, plus: "+", label: "Full-Stack & Web Builds" },
+    { target: 5, plus: "+", label: "Full-Stack & Web Builds" },
     { target: 100, plus: "%", label: "Detail & Process Driven" },
   ],
   stack: [
